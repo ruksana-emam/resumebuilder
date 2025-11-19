@@ -1,0 +1,58 @@
+{
+  "resumeDatas": [
+    {
+      "id": "a634",
+      "fullName": "siddeque",
+      "jobTitle": "rrss",
+      "location": "rsss",
+      "email": "111",
+      "phn": "222",
+      "githubl": "w3qt3tgg",
+      "linkdln": "222",
+      "portfoliolink": "222",
+      "courseName": "22",
+      "collegeName": "22",
+      "university": "22",
+      "yearPass": "22",
+      "jobName": "22",
+      "companyName": "22",
+      "locatiojob": "22",
+      "jobDuration": "22",
+      "professionalSummary": "srhhjhrhzzz",
+      "skills": [
+        "React",
+        "MongoDB",
+        "Node",
+        "Express",
+        "22dd"
+      ]
+    },
+    {
+      "id": "c372",
+      "fullName": "Ruksana.E",
+      "jobTitle": "Full Stack Developer",
+      "location": "TVM",
+      "email": "ruksanae2002@gmail.com",
+      "phn": "8157981492",
+      "githubl": "githublink",
+      "linkdln": "linkedin",
+      "portfoliolink": "portfoliolink",
+      "courseName": "CSE",
+      "collegeName": "CEP",
+      "university": "KTU",
+      "yearPass": "2025",
+      "jobName": "INTERNSHIP",
+      "companyName": "LUMINAR",
+      "locatiojob": "TVM",
+      "jobDuration": "6 MONTHS",
+      "professionalSummary": "I'm a passionate full-stack developer with hands-on experience in React, Node...IM A BTECH GRADUATE. ",
+      "skills": [
+        "React",
+        "MongoDB",
+        "Node",
+        "Express",
+        "Angular"
+      ]
+    }
+  ]
+}
